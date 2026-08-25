@@ -60,7 +60,7 @@
     "markdown-it": "14.1.0",
     "markdown-it-highlightjs": "3.3.1",
     "mathjs": "^15.1.0",
-    "mermaid": "9.4.3",
+    "mermaid": "10.9.8",
     "mime": "^4.0.4",
     "mime-match": "^1.0.2",
     "quill-image-resize-module-react": "^3.0.0",
@@ -78,7 +78,7 @@
     "react-quill": "^2.0.0",
     "react-router-dom": "^6.30.1",
     "react-to-print": "^2.14.7",
-    "sanitize-html": "2.13.0",
+    "sanitize-html": "2.17.5",
     "tabulator-tables": "^6.3.1",
     "use-deep-compare-effect": "^1.8.1",
     "vditor": "^3.10.3"
